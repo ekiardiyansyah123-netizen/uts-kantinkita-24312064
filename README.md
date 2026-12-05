@@ -1,51 +1,68 @@
 # KantinKita — Sistem Pemesanan dan Manajemen Kantin Kampus
 
-## Tujuan Proyek
+KantinKita adalah proyek sistem kantin kampus berbasis web yang direncanakan untuk membantu mahasiswa memesan makanan serta membantu kasir dan pengelola kantin menangani transaksi, menu, stok, dan penjualan. Repository ini saat ini berfokus pada dokumentasi kebutuhan dan perencanaan proyek.
 
-KantinKita direncanakan sebagai sistem kantin kampus berbasis web untuk mempermudah proses pemesanan makanan, pencatatan transaksi, pengelolaan stok, dan pemantauan penjualan kantin. Sistem ini ditujukan untuk membantu mahasiswa, kasir, pemilik stan, dan pengelola kantin menjalankan kegiatan kantin dengan lebih tertata.
+## Tujuan
 
-## Masalah Pengguna
+KantinKita bertujuan mempermudah pemesanan makanan, pencatatan transaksi, pengelolaan stok, dan pemantauan penjualan kantin. Sistem diharapkan membantu mengurangi antrean, membuat pencatatan lebih teratur, dan memudahkan pengguna mengetahui informasi pesanan.
 
-KantinKita ditujukan untuk membantu mengatasi permasalahan berikut:
+## Fitur Utama yang Direncanakan
 
-- Antrean panjang saat mahasiswa membeli makanan.
-- Pencatatan transaksi yang masih dilakukan secara manual.
-- Mahasiswa kesulitan mengetahui status pesanan.
-- Pengelola kesulitan memantau stok dan penjualan.
+- Kasir masuk ke sistem, melihat menu, mencatat transaksi, menghitung total, mencatat metode pembayaran, dan memberikan bukti transaksi.
+- Mahasiswa mencari menu dan melihat harga, membuat preorder, menentukan waktu pengambilan, serta melihat status pesanan.
+- Pemilik stan menambah menu dan memperbarui stok; menu yang habis tidak dapat dipesan.
+- Pengelola melihat laporan penjualan harian dan menyaring laporan berdasarkan tanggal.
+- Sistem mendukung riwayat transaksi atau pesanan, pembatalan sesuai aturan, serta pesan yang jelas jika koneksi terputus.
 
-## Ruang Lingkup Proyek
+Ruang lingkup terperinci dan batasan fitur terdapat pada [dokumen ruang lingkup](docs/ruang-lingkup.md). Fitur di atas merupakan kebutuhan yang direncanakan, bukan fitur aplikasi yang sudah berjalan.
 
-Fitur yang direncanakan untuk KantinKita meliputi:
+## Struktur Repository
 
-- Kasir dapat masuk ke sistem.
-- Kasir dapat melihat menu dan mencatat transaksi.
-- Mahasiswa dapat mencari menu dan melihat harga.
-- Mahasiswa dapat membuat preorder dan menentukan waktu pengambilan.
-- Mahasiswa dapat melihat status pesanan.
-- Pemilik stan dapat mengelola menu dan stok.
-- Pengelola dapat melihat laporan penjualan.
-- Sistem menyediakan riwayat transaksi dan pesanan.
+```text
+.
+├── README.md
+└── docs/
+    ├── acceptance-criteria.md
+    ├── kebutuhan-fungsional.md
+    ├── kebutuhan-nonfungsional.md
+    ├── pengguna.md
+    ├── ruang-lingkup.md
+    ├── user-stories.md
+    └── visi-produk.md
+```
 
-Fitur-fitur tersebut merupakan ruang lingkup yang direncanakan; implementasi website belum tersedia di folder proyek saat ini.
+GitHub Issues repository memuat backlog kebutuhan dan menjadi referensi untuk user stories serta acceptance criteria.
 
-## Daftar Berkas Repository
+## Mendapatkan dan Membuka Repository
 
-Berkas yang tersedia di folder proyek saat ini:
+Pastikan Git telah tersedia, kemudian jalankan perintah berikut di terminal:
 
-| Berkas atau folder | Keterangan |
-| --- | --- |
-| `README.md` | Dokumentasi proyek ini. |
+```powershell
+git clone https://github.com/ekiardiyansyah123-netizen/uts-kantinkita-24312064.git
+cd uts-kantinkita-24312064
+code .
+```
 
-Folder `docs` belum tersedia. Folder tersebut dapat digunakan untuk dokumentasi pengembangan berikutnya.
+Perintah `code .` membuka folder repository di Visual Studio Code jika perintah tersebut tersedia. Sebagai alternatif, buka Visual Studio Code, pilih **File → Open Folder**, lalu pilih folder `uts-kantinkita-24312064`.
 
-## Cara Menjalankan Proyek
+## Panduan Membaca Dokumentasi
 
-Website belum dapat dijalankan dari folder proyek saat ini karena belum terdapat kode aplikasi, berkas konfigurasi, atau petunjuk perintah untuk menjalankannya. Setelah berkas implementasi dan konfigurasi proyek tersedia, bagian ini perlu diperbarui dengan langkah menjalankan yang sesuai.
+Untuk memahami proyek secara berurutan, mulai dari dokumen berikut:
 
-## Teknologi yang Digunakan
+1. [Visi produk](docs/visi-produk.md) untuk tujuan dan nilai yang ditawarkan.
+2. [Profil pengguna](docs/pengguna.md) untuk peran dan kebutuhan pengguna.
+3. [Ruang lingkup](docs/ruang-lingkup.md) untuk fitur In Scope dan Out of Scope.
+4. [Kebutuhan fungsional](docs/kebutuhan-fungsional.md) dan [kebutuhan nonfungsional](docs/kebutuhan-nonfungsional.md) untuk persyaratan sistem.
+5. [User stories](docs/user-stories.md) dan [acceptance criteria](docs/acceptance-criteria.md) untuk kebutuhan yang ditautkan ke GitHub Issues dan kriteria penerimaannya.
 
-Teknologi proyek belum dapat diidentifikasi dari berkas yang tersedia saat ini. Tidak ada framework, bahasa pemrograman, maupun database yang dapat dikonfirmasi berdasarkan isi folder proyek.
+## Status Proyek
+
+Repository saat ini berisi dokumentasi proyek dan backlog GitHub Issues. Aplikasi KantinKita belum diimplementasikan di repository ini. Karena itu, belum tersedia perintah untuk menjalankan website; jangan menganggap kebutuhan yang didokumentasikan sebagai fitur yang sudah dapat digunakan.
+
+## Teknologi
+
+Dokumentasi ditulis dalam Markdown dan dikelola menggunakan GitHub. Teknologi implementasi aplikasi maupun database belum dapat ditetapkan dari berkas yang tersedia.
 
 ## Catatan Keamanan
 
-Repository ini direncanakan bersifat publik. Jangan menyimpan atau mengunggah password, token, API key, maupun data pribadi yang tidak diperlukan ke dalam repository.
+Repository ini bersifat publik. Jangan menyimpan password, token, API key, atau data pribadi yang tidak diperlukan di dalam repository.
