@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # KantinKita — Sistem Pemesanan dan Manajemen Kantin Kampus
 
 ## Tujuan Proyek
@@ -50,6 +49,3 @@ Teknologi proyek belum dapat diidentifikasi dari berkas yang tersedia saat ini. 
 ## Catatan Keamanan
 
 Repository ini direncanakan bersifat publik. Jangan menyimpan atau mengunggah password, token, API key, maupun data pribadi yang tidak diperlukan ke dalam repository.
-=======
-# uts-kantinkita-24312064
->>>>>>> 3ca98d0f3ea4ac564b968a8c8f634435c6f6af5f
