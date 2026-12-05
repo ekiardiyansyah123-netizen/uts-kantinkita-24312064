@@ -36,10 +36,12 @@ Fitur berikut tidak termasuk dalam ruang lingkup pengembangan awal KantinKita:
 1. **Pembayaran melalui payment gateway**
    - Sistem tidak mengintegrasikan pembayaran otomatis melalui layanan pihak ketiga.
    - Pencatatan metode pembayaran dilakukan oleh kasir.
+   - **Alasan tidak dikembangkan pada tahap awal:** Integrasi payment gateway memerlukan kerja sama dan konfigurasi layanan eksternal serta penanganan keamanan pembayaran. Tahap awal difokuskan pada pencatatan transaksi dan metode pembayaran oleh kasir.
 
 2. **Layanan pengantaran makanan**
    - Sistem tidak menyediakan layanan kurir atau pelacakan pengantaran.
    - Pesanan dilakukan untuk transaksi dan pengambilan di kantin.
+   - **Alasan tidak dikembangkan pada tahap awal:** Pengantaran membutuhkan pengelolaan kurir, proses distribusi, dan pelacakan yang berada di luar alur pemesanan serta pengambilan langsung di kantin. Fokus awal adalah memastikan proses pemesanan dan pengambilan di lokasi berjalan sesuai kebutuhan.
 
 ## 3. Batasan Proyek
 
